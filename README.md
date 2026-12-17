@@ -80,7 +80,7 @@ This writes the user configuration. Use `--ida-user` to specify an absolute
 profile directory. Hex-Rays can then annotate operands during decompilation.
 Field cross-references can still be incomplete.
 
-See the [static analysis guide](src/ida_mcp_extended/skills/ida-mcp-static/SKILL.md)
+See the [static analysis guide](ida_mcp_extended/skills/ida-mcp-static/SKILL.md)
 for choosing editors, reading locators and checking a partial batch.
 
 ## License

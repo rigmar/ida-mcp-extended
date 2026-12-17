@@ -25,9 +25,8 @@ Repository = "https://github.com/rigmar/ida-mcp-extended"
 ida-mcp-extended = "ida_mcp_extended.transport.server:main"
 ida-mcp-profile = "ida_mcp_extended.ida_profile:main"
 
-[tool.setuptools.packages.find]
-where = ["src"]
-namespaces = false
+[tool.setuptools]
+include-package-data = false
 
 [tool.setuptools.package-data]
 ida_mcp_extended = ["skills/ida-mcp-static/SKILL.md"]
